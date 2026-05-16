@@ -1,7 +1,7 @@
 CC      = gcc
 CFLAGS  = -Wall -Wextra -Wpedantic -std=c11 -O2
 TARGET  = sysmon
-SRCS    = main.c cpu.c mem.c disk.c net.c util.c
+SRCS    = main.c cpu.c mem.c disk.c net.c util.c thermal.c
 OBJS    = $(SRCS:.c=.o)
 
 .PHONY: all clean
